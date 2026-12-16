@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: reelify
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: APP_PASSWORD
+        sync: false
